@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# TotalSegmentator weights are downloaded separately (see README.md)
+weights/anatomy/weights/

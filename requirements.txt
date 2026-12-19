@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0+cu124
+torchvision==0.21.0
+numpy==2.2.6
+scipy==1.18.1
+scikit-learn==1.9.1
+nibabel==5.5.0
+threadpoolctl==3.8.0
+TotalSegmentator==2.18.0
+nnunetv2==2.8.1
+simpleitk==2.5.7

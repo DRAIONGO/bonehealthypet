@@ -1,0 +1,26 @@
+{
+  "autopet_only": {
+    "file": "autopet_only/checkpoint.pt",
+    "sha256": "02d097e9399ffd3a6340210710af5767e986c3247996e51b340544a1800e9e93"
+  },
+  "autopet_copenhagen_native_threshold25": {
+    "file": "autopet_copenhagen_native_threshold25/checkpoint.pt",
+    "sha256": "aaa590b0744e8fdd0a201199905b0a4a942d4778afff15adf86c8b692ed2761c"
+  },
+  "autopet_mask_geometry": {
+    "file": "autopet_mask_geometry/checkpoint.pt",
+    "sha256": "7bb14304675958587cdd761a8f39a3dbfdaffd073c7827ed1103a1cb2694cd2d"
+  },
+  "nonbone_suv_q70": {
+    "file": "nonbone_suv_q70/checkpoint.pt",
+    "sha256": "2928536702b6113d85fc320b534a1e469110ea7acefab108fe76462520087e1a"
+  },
+  "nonbone_suv_q85": {
+    "file": "nonbone_suv_q85/checkpoint.pt",
+    "sha256": "53cafa73179c4365650db5f873d46b164e673a38123d8462fb2e4c0f5d46e4be"
+  },
+  "skeleton_context_nonbone_ct": {
+    "file": "skeleton_context_nonbone_ct/checkpoint.pt",
+    "sha256": "353c8ff64438021b7e06e7c8569b254c966c60edb3aa15b4430aadda5ff1c969"
+  }
+}
