@@ -56,6 +56,10 @@ All checkpoints are verified by SHA-256 before loading (`weights/initialization/
 | `stage1/vertebral_reference` | Anatomical calibration of the vertebrae against other vertebrae of the same examination |
 | `stage1/blind_reference_mixture` | Fusion model that combines the higher and the lower estimate into the expected map |
 
+## Version
+
+The current version is 1.0.0, the first public release. The git tag `v1.0.0` and the [GitHub release v1.0.0](https://github.com/DRAIONGO/bonehealthypet/releases/tag/v1.0.0) built from it point to the commit that contains this section, so they identify one fixed state of the code and the model weights.
+
 ## License
 
 The code is released under the [PolyForm Noncommercial License 1.0.0](LICENSE). The model weights in `weights/` are released under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](weights/LICENSE) (CC BY-NC-SA 4.0). Both licenses permit use for research, education and other noncommercial purposes. Adaptations of the weights must be shared under the same license.
